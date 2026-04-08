@@ -54,3 +54,7 @@ All job entries are deleted from the database instead of only one.
 ## Impact
 
 An authenticated attacker can delete all job postings in the system, leading to complete data loss and disruption of service.
+
+
+## Reference
+https://codeastro.com/online-job-portal-project-in-php-mysql-with-source-code/
